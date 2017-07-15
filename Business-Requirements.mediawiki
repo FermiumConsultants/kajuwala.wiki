@@ -1,0 +1,23 @@
+1)	Login 
+a.	Users must enter his/her user-name/password
+b.	Resetting the password should be a self-service to the user. 
+c.	After the successful login show a dummy page. 
+d.	Provide contact details to contact support in-case of issues while login. 
+2)	User Management
+a.	Users will be assigned with three roles at the time of creation – user/admin/superadmin
+b.	User:
+i.	Can customize his profile
+c.	Admin:	
+i.	Can create/update/delete users
+d.	Super Admin 
+i.	This is for site administrators 
+ii.	Who can reset Admin’s profiles given to customers 
+3)	User profile
+a.	First Name*, Last Name*, Contact Number*, Email Id*, username*, password*
+b.	Avatar, Address
+4)	Entitlements:
+a.	View/Grant/Revoke roles to users
+
+
+
+
